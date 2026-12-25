@@ -60,4 +60,4 @@ The exact Skills import UI may vary by product version and account availability.
 
 ## License
 
-No license has been specified yet. Until a license is added, the repository is publicly viewable but reuse and redistribution are not automatically granted. Add a license only after confirming the intended terms and rights to all included material.
+This project is licensed under the [MIT License](LICENSE). You may use, copy, modify, merge, publish, distribute, sublicense, and sell copies of the software, subject to the license notice and warranty disclaimer. The license applies to this repository's original project materials; it does not grant rights to third-party papers, datasets, figures, or other external content referenced by examples.
