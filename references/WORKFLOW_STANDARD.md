@@ -36,7 +36,7 @@ Do not generate DOCX, TeX, or translated full text unless requested.
 1. Reuse existing translation and review notes; do not restart from scratch.
 2. Create structured Markdown as the canonical editable source.
 3. Preserve source order, heading hierarchy, equation labels, figure/table numbering, reference numbering, footnotes, and captions.
-4. Create Google Docs review copy and DOCX/TeX/PDF only as requested and only where supported.
+4. Apply the Drive Publication defaults in SKILL.md and Section 8. Produce other final formats only when requested. Keep conversion intermediates private.
 5. Run QA and read-back before declaring delivery complete.
 
 Stages are independently resumable. A user may stop after extraction, research notes, translation, review draft, DOCX, or final QA.
@@ -130,6 +130,19 @@ A temporary DOCX generated from the Markdown was structurally inspected. The rec
 Record each gate independently.
 
 ## 8. Google Docs and Drive management
+
+### Publication delivery procedure
+
+- Resolve the destination by ID. If it is already the paper folder, reuse it. When organizing a Literature intake, create or reuse a short paper folder before extraction and record its ID. Move the original only within the authorized scope, retaining its ID, filename and hash. Check inherited access before moving. Never overwrite it.
+- Direct children for the default are the source PDF, `figures/`, a native translated document and a native reading guide. Keep full-resolution, named figure and table assets in `figures/`. Track split panels or multi-page figures separately from logical figure numbers. Do not add logs, archives, preview Markdown or conversion files to the reading folder. Reuse reviewed outputs. If unrelated files or user changes prevent consolidation, preserve them and report the exception.
+- Translate every section in order. Start with title, original title, authors, source and translation status. Include explicit provenance and compact editorial notes. Put each original illustration or legible crop beside the matching translated caption. Keep figure text, axes, units and table headers readable at normal viewing size.
+- Build a separate guide around the reader's goal. Include a suggested page/figure route, a few prerequisites, a worked example or system trace, evidence limits and self-check questions. Use direct source links and identify derived examples.
+- For each document, build a private DOCX using Section 7. Use a supported math syntax. Where tags are dropped, carry the original numbers as visible labels and check them separately. Count inline and display equations, embedded image occurrences and native tables. Inspect the actual conversion output, including the most complex equation.
+- Import with native Google Docs conversion in the intended folder. Re-fetch every tab (`documentTab.body` or `body`), including nested tables. Compare equations, inline images, tables, captions, references and document boundaries with the DOCX. Search for raw TeX and unresolved paths. Check a piecewise expression branch by branch. Import can flatten cases into one ambiguous line even when object counts match. If necessary, repeat the output for each mutually exclusive condition with explicit separators, preserving the equation label. If an equation is lost or clipped, simplify its layout without changing meaning and retry in staging. Never represent a raster fallback as editable.
+- Inspect the Google Docs view or a rendered export. If the export exceeds limits, check representative sections using the same import path, including all difficult formulas. Report exact coverage. Counts cannot prove visual quality. If a check fails, retain a draft and explain the blocker.
+- Re-list the folder and confirm IDs and access. Only remove unmodified temporary copies created by this run. Archive earlier outputs only with authorization. Return direct links to the two Docs and folder. Explicit user overrides take priority.
+
+### Connector details
 
 - List the destination folder before creating folders/files. Reuse an existing folder and canonical file ID.
 - Record the Drive ID and URL for each artifact. Names are not unique identifiers.

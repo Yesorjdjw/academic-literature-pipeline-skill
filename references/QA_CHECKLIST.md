@@ -60,6 +60,17 @@ For each formula, record source page, equation number, transcription status, and
 - [ ] No duplicate or temporary draft mistaken for final.
 - [ ] Original PDF not overwritten or moved unintentionally.
 
+### Drive Publication defaults
+
+- [ ] One paper folder reused or created, with source identity and access preserved.
+- [ ] Four direct entries verified or explicit exception documented. No working files exposed by default.
+- [ ] Translation and reading guide are distinct native Docs. Both were reopened.
+- [ ] Every required image or table appears inline and has a legible caption. Split images map to original numbers.
+- [ ] Inline and display math survived conversion. No literal delimiters, TeX commands or local asset paths remain in reading text.
+- [ ] Piecewise functions preserve each condition and result. Matrices preserve row and column boundaries.
+- [ ] Visual checks cover formulas, dense tables and images. Record exact coverage and untested portions.
+- [ ] Guide has source locations, evidence limits and questions. No claims of learner completion.
+
 ## G. Severity and release decision
 
 ### P0 — release blocker

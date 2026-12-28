@@ -8,9 +8,17 @@ A structured paper-reading, research, and publication workflow designed for Chat
 
 - **Reading** — extract searchable text, map sections, summarize, and answer focused questions with page references.
 - **Research** — organize methods, equations, parameters, datasets, results, limitations, and evidence.
-- **Publication** — translate or edit academic papers, preserve figures and mathematical notation, prepare requested document formats, and run quality checks.
+- **Publication** — translate or edit academic papers, preserve figures and mathematical notation, use native Docs for Drive delivery by default, and run quality checks.
 - **Resumable execution** — use manifests and checkpoints to avoid repeating completed work.
 - **Evidence-aware QA** — distinguish verified source facts, generated-but-unverified artifacts, interpretation, uncertainty, and untested procedures.
+
+## Drive Publication defaults (v1.1.0)
+
+Each paper gets one short folder with four entries: the unchanged source PDF, `figures/`, a translated Google Doc and a separate Google Docs reading guide. The translation includes embedded illustrations and rendered mathematics. Intermediate Markdown, DOCX and verification records stay in the working area. Existing folders are reused. Source moves require authorization and preserved access.
+
+Example request: “Use Publication mode for this PDF in Literature. Translate into Chinese, organize the original in the paper folder and prepare a beginner reading guide.”
+
+Override the defaults by naming a different format or location. Unsupported conversion or missing visual checks must be disclosed.
 
 ## Repository layout
 
@@ -28,7 +36,7 @@ A structured paper-reading, research, and publication workflow designed for Chat
 
 1. Download or clone this repository.
 2. In ChatGPT, open the Skills management/import interface available to your account.
-3. Import the skill using `SKILL.md` (or the repository ZIP if the interface accepts ZIP imports).
+3. Upload the complete skill folder as a ZIP, keeping SKILL.md and references/ together. Use the upload options available to your account.
 4. Start a conversation with an academic paper or source document and specify whether you want Reading, Research, or Publication mode.
 
 The exact Skills import UI may vary by product version and account availability.

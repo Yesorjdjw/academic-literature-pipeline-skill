@@ -1,6 +1,6 @@
 # Literature Pipeline Manifest
 
-> Copy one manifest per paper. Update it at every checkpoint. Do not remove unresolved issues to make the status look complete.
+> Keep this checkpoint in private working storage. Copy one manifest per paper. Update it at every checkpoint. Do not remove unresolved issues to make the status look complete.
 
 ## 1. Project identity
 
@@ -25,11 +25,18 @@
 | Artifact | Canonical ID/path | Version/hash | Generated at | Status | Read-back checked |
 |---|---|---|---|---|---|
 | Markdown | | | | not_started | no |
-| Google Docs review | | | | not_started | no |
+| Native translation | | | | not_started | no |
+| Native guide | | | | not_started | no |
 | DOCX | | | | not_started | no |
 | TeX | | | | not_started | no |
 | PDF | | | | not_started | no |
 | Figures/assets | | | | not_started | no |
+
+- Paper folder ID and four direct entries:
+- Original ID, parent, access and hash before/after:
+- Expected / actual inline and display math, images, tables and captions:
+- Rendered coverage and missing checks:
+- User overrides and archive authorizations:
 
 Allowed stage statuses: `not_started`, `in_progress`, `generated_unverified`, `verified`, `blocked`.
 
